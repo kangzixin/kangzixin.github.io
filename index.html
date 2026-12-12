@@ -1,24 +1,22 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Zixin Kang</title>
-  <meta name="description" content="Zixin Kang, master's student at Huazhong University of Science and Technology. Computational biology, metagenomics, and drug discovery.">
-  <meta property="og:title" content="Zixin Kang">
-  <meta property="og:description" content="Master's student at Huazhong University of Science and Technology. Computational biology, metagenomics, and drug discovery.">
-  <meta property="og:type" content="profile">
-  <meta property="og:image" content="assets/avatar.jpg">
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#151a17" media="(prefers-color-scheme: dark)">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css">
-  <script type="application/ld+json">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zixin Kang | Computational Biology</title>
+<meta name="description" content="Zixin Kang, master's student in bioinformatics at HUST. Computational biology, metagenomics, and drug discovery.">
+<meta property="og:title" content="Zixin Kang | Computational Biology">
+<meta property="og:description" content="Master's student in bioinformatics at HUST.">
+<meta property="og:type" content="profile">
+<meta property="og:image" content="https://kangzixin.github.io/assets/avatar.jpg">
+<link rel="canonical" href="https://kangzixin.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Zixin Kang",
-    "image": "assets/avatar.jpg",
+    "image": "https://kangzixin.github.io/assets/avatar.jpg",
     "email": "mailto:29590kang@gmail.com",
     "jobTitle": "Master's student",
     "affiliation": {
@@ -32,214 +30,79 @@
     ]
   }
   </script>
+<style>
+:root { color-scheme:light dark; --bg:#fafaf7; --ink:#172522; --muted:#53635d; --line:#d7ded8; --accent:#17614e; }
+@media (prefers-color-scheme:dark) { :root { --bg:#151c19; --ink:#e8efea; --muted:#aab9b0; --line:#3c4942; --accent:#98dec5; } }
+*, *::before, *::after { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; }
+main { width:min(100%,70rem); margin-inline:auto; padding:clamp(1.5rem,7vh,4.25rem) clamp(1rem,5vw,3rem) 1.5rem; }
+.identity { display:grid; grid-template-columns:5rem minmax(0,1fr); gap:1.2rem; align-items:center; }
+.avatar { width:5rem; height:5rem; object-fit:cover; border-radius:50%; display:block; }
+h1 { margin:0; font:600 clamp(2.35rem,5vw,3.65rem)/1.07 Georgia,serif; letter-spacing:-.04em; }
+.affiliation { margin:.35rem 0 0; color:var(--muted); font-size:.95rem; }
+a { color:var(--accent); text-underline-offset:.2em; }
+a:hover { text-decoration-thickness:.12em; }
+a:focus-visible { outline:2px solid var(--accent); outline-offset:4px; border-radius:2px; }
+.contact { display:flex; flex-wrap:wrap; gap:.35rem 1.1rem; margin:1rem 0 1.5rem; font-size:.88rem; }
+.contact a, .code { font-weight:600; }
+.content { border-top:1px solid var(--line); display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.25fr); gap:clamp(1.5rem,5vw,4.5rem); padding-top:1.3rem; }
+h2 { margin:0 0 .58rem; font-size:.76rem; line-height:1.45; font-weight:750; letter-spacing:.12em; text-transform:uppercase; }
+.research-copy { margin:0; max-width:36ch; }
+.education { margin-top:1.18rem; }
+.education ul,.papers { list-style:none; padding:0; margin:0; }
+.education li+li { margin-top:.4rem; }
+.education li,.papers p { font-size:.84rem; color:var(--muted); }
+.education strong { color:var(--ink); font-weight:600; }
+.papers li { padding:.47rem 0; border-top:1px solid var(--line); }
+.papers li:first-child { padding-top:0; border-top:0; }
+.paper { font-weight:630; text-decoration:none; line-height:1.3; }
+.paper:hover { text-decoration:underline; }
+.papers p { margin:.08rem 0 0; }
+#experience:target,#research:target,#publications:target,.papers li:target { outline:2px solid var(--accent); outline-offset:5px; }
+@media(max-width:44rem) { main { padding-top:1.55rem; } .content { grid-template-columns:1fr; gap:1.2rem; } .identity { grid-template-columns:3.8rem minmax(0,1fr); gap:.85rem; } .avatar { width:3.8rem; height:3.8rem; } .contact { margin:.85rem 0 1rem; gap:.25rem .9rem; } .education { margin-top:.9rem; } }
+@media(max-height:540px) and (min-width:44.01rem) { main { padding-top:1rem; } .contact { margin:.75rem 0 1rem; } }
+</style>
 </head>
 <body>
-  <svg class="sprite" aria-hidden="true" focusable="false">
-    <symbol id="i-mail" viewBox="0 0 24 24">
-      <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-        <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/>
-        <rect x="2" y="4" width="20" height="16" rx="2"/>
-      </g>
-    </symbol>
-    <symbol id="i-scholar" viewBox="0 0 24 24">
-      <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/>
-        <path d="M22 10v6"/>
-        <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/>
-      </g>
-    </symbol>
-    <symbol id="i-github" viewBox="0 0 24 24">
-      <path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
-    </symbol>
-    <symbol id="i-dna" viewBox="0 0 24 24">
-      <path d="M9 3c0 3 6 5 6 8s-6 5-6 8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-      <path d="M15 3c0 3-6 5-6 8s6 5 6 8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-      <line x1="8" y1="7" x2="16" y2="7" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" opacity="0.45"/>
-      <line x1="8" y1="11" x2="16" y2="11" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" opacity="0.45"/>
-      <line x1="8" y1="17" x2="16" y2="17" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" opacity="0.45"/>
-    </symbol>
-    <symbol id="i-microbe" viewBox="0 0 24 24">
-      <circle cx="12" cy="12" r="6.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
-      <circle cx="10.5" cy="10" r="1.5" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.6"/>
-      <circle cx="14" cy="13.5" r="1" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.6"/>
-      <line x1="5.5" y1="8" x2="3" y2="6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
-      <line x1="17" y1="6.5" x2="19.5" y2="4.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
-      <line x1="18" y1="15" x2="21" y2="16" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
-    </symbol>
-    <symbol id="i-flask" viewBox="0 0 24 24">
-      <circle cx="12" cy="7" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
-      <circle cx="6" cy="17" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
-      <circle cx="18" cy="17" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
-      <line x1="10.5" y1="9" x2="7.5" y2="15" stroke="currentColor" stroke-width="1.4"/>
-      <line x1="13.5" y1="9" x2="16.5" y2="15" stroke="currentColor" stroke-width="1.4"/>
-      <line x1="8.5" y1="17" x2="15.5" y2="17" stroke="currentColor" stroke-width="1.4"/>
-    </symbol>
-    <symbol id="i-paper" viewBox="0 0 24 24">
-      <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/>
-        <path d="M14 2v5a1 1 0 0 0 1 1h5"/>
-        <path d="M16 13H8"/>
-        <path d="M16 17H8"/>
-      </g>
-    </symbol>
-    <symbol id="i-code" viewBox="0 0 24 24">
-      <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-        <path d="m16 18 6-6-6-6"/>
-        <path d="m8 6-6 6 6 6"/>
-      </g>
-    </symbol>
-    <symbol id="i-orcid" viewBox="0 0 256 256">
-      <path fill="#A6CE39" d="M256 128c0 70.7-57.3 128-128 128S0 198.7 0 128 57.3 0 128 0s128 57.3 128 128z"/>
-      <path fill="#fff" d="M86.3 186.2H70.9V79.1h15.4v107.1z"/>
-      <path fill="#fff" d="M108.9 79.1h41.6c39.6 0 57 28.3 57 53.6 0 27.5-21.5 53.6-56.8 53.6h-41.8V79.1zM124.3 172.4h24.5c34.9 0 42.9-26.5 42.9-39.7 0-21.5-13.7-39.7-43.7-39.7h-23.7V172.4z"/>
-      <path fill="#fff" d="M88.7 56.8c0 5.5-4.5 10.1-10.1 10.1-5.6 0-10.1-4.6-10.1-10.1 0-5.6 4.5-10.1 10.1-10.1 5.6 0 10.1 4.6 10.1 10.1z"/>
-    </symbol>
-    <symbol id="i-chevron" viewBox="0 0 24 24">
-      <path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-    </symbol>
-  </svg>
-  <a class="skip" href="#publications">Skip to publications</a>
-  <div class="frame">
-  <nav class="sidenav" aria-label="Sections">
-    <button type="button" class="sidenav-toggle" aria-expanded="false" aria-controls="section-nav">
-      <span class="sidenav-kicker">Sections</span>
-      <span class="sidenav-now" id="sidenav-now">Research</span>
-      <svg class="icon chevron" aria-hidden="true" focusable="false"><use href="#i-chevron"></use></svg>
-    </button>
-    <ol id="section-nav">
-      <li><a href="#research">Research</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#publications">Publications</a></li>
-    </ol>
-  </nav>
-  <main class="page">
-    <header class="intro">
-      <img class="avatar" src="assets/avatar.jpg" alt="Zixin Kang" width="168" height="168">
-      <div class="intro-copy">
-        <h1>Zixin Kang</h1>
-        <p class="role">Master's student</p>
-        <p class="affil">
-          <span class="affil-line">College of Life Science and Technology</span>
-          <span class="affil-line"><a href="https://www.hust.edu.cn/">Huazhong University of Science and Technology</a></span>
-          <span class="affil-line">Wuhan, China</span>
-        </p>
-        <ul class="contact">
-          <li><a href="mailto:29590kang@gmail.com"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-mail"></use></svg><span class="label">29590kang@gmail.com</span></a></li>
-          <li><a href="https://scholar.google.com/citations?user=aIDjz6MAAAAJ&hl=en"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-scholar"></use></svg><span class="label">Google Scholar</span></a></li>
-          <li><a href="https://github.com/kangzixin"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-github"></use></svg><span class="label">GitHub</span></a></li>
-          <li><a href="https://orcid.org/0009-0005-4993-7827"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-orcid"></use></svg><span class="label">ORCID</span></a></li>
-        </ul>
+<main>
+  <header>
+    <div class="identity">
+      <img class="avatar" src="assets/avatar.jpg" width="80" height="80" alt="">
+      <div><h1>Zixin Kang</h1>
+        <p class="affiliation">Master’s student in bioinformatics · <a href="https://www.hust.edu.cn/">Huazhong University of Science and Technology</a></p>
       </div>
-    </header>
-
-    <section class="block" id="research" aria-labelledby="research-heading">
-      <h2 id="research-heading">Research</h2>
-      <ul class="interests">
-        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-dna"></use></svg><span>Computational Biology</span></li>
-        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-microbe"></use></svg><span>Metagenomics</span></li>
-        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-flask"></use></svg><span>Drug Discovery</span></li>
+    </div>
+    <nav class="contact" aria-label="Contact and profiles">
+      <a href="mailto:29590kang@gmail.com">Email</a>
+      <a href="https://scholar.google.com/citations?user=aIDjz6MAAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="https://github.com/kangzixin">GitHub</a>
+      <a href="https://orcid.org/0009-0005-4993-7827">ORCID</a>
+    </nav>
+  </header>
+  <div class="content">
+    <div>
+      <section id="research" aria-labelledby="research-heading">
+        <h2 id="research-heading">Research</h2>
+        <p class="research-copy">I use computational biology to study microbiomes and discover bioactive molecules from metagenomic data.</p>
+      </section>
+      <section class="education" id="experience" aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
+        <ul>
+          <li><strong>M.S. in Bioinformatics</strong> (in progress) · 2025–present · <a href="https://github.com/HUST-NingKang-Lab">Ning Lab</a></li>
+          <li><strong>B.Eng. in Biomedical Engineering</strong> · 2021–2025 · HUST</li>
+        </ul>
+      </section>
+    </div>
+    <section id="publications" aria-labelledby="publications-heading">
+      <h2 id="publications-heading">Selected publications</h2>
+      <ul class="papers">
+      <li id="pub-mgm"><a class="paper" href="https://doi.org/10.1002/advs.202513333">MGM: A foundation model for microbiome analysis</a><p><cite>Advanced Science</cite> · 2026 · Co-first author · <a class="code" href="https://github.com/HUST-NingKang-Lab/MGM" aria-label="Code for MGM: A foundation model for microbiome analysis">Code</a></p></li>
+      <li id="pub-review"><a class="paper" href="https://doi.org/10.1002/ggn2.70046">Foundation models for microbiome research</a><p><cite>Advanced Genetics</cite> · 2026 · Review</p></li>
+      <li id="pub-atlantis"><a class="paper" href="https://doi.org/10.1093/bib/bbaf631.027">Antimicrobial peptides from extreme environments</a><p><cite>Briefings in Bioinformatics</cite> · 2025 · Conference abstract</p></li>
+      <li id="pub-bdb"><a class="paper" href="https://doi.org/10.1021/acs.analchem.4c02651">A Blu-ray disc biosensor for point-of-care testing</a><p><cite>Analytical Chemistry</cite> · 2024 · Co-first author · <a class="code" href="https://github.com/kangzixin/BD_data_processing" aria-label="Code for A Blu-ray disc biosensor for point-of-care testing">Code</a></p></li>
       </ul>
     </section>
-
-    <section class="block" id="experience" aria-labelledby="experience-heading">
-      <h2 id="experience-heading">Experience</h2>
-      <ol class="exp-list">
-        <li class="exp">
-          <p class="exp-when">2025–present</p>
-          <div class="exp-body">
-            <h3 class="exp-title">M.S. student in Bioinformatics</h3>
-            <p class="exp-org"><img class="exp-emblem" src="assets/hust-emblem-full.png" width="840" height="657" alt="Emblem of Huazhong University of Science and Technology"><span>Department of Bioinformatics and Systems Biology<br>Huazhong University of Science and Technology</span></p>
-            <p class="exp-note">Research focus: computational biology at <a href="http://www.microbioinformatics.org/">Ning Lab</a>.</p>
-          </div>
-        </li>
-        <li class="exp">
-          <p class="exp-when">2021–2025</p>
-          <div class="exp-body">
-            <h3 class="exp-title">B.Eng. in Biomedical Engineering</h3>
-            <p class="exp-org"><img class="exp-emblem" src="assets/hust-emblem-full.png" width="840" height="657" alt="Emblem of Huazhong University of Science and Technology"><span>Department of Biomedical Engineering<br>Huazhong University of Science and Technology</span></p>
-            <p class="exp-note">Experimental Class of the Excellent Engineer Program in Biomedical Engineering (Shengzhuo Class).</p>
-            <div class="exp-nested">
-              <p class="exp-when">2023–2024</p>
-              <p class="exp-note">Undergraduate research developing microfluidic and signal-processing algorithms at <a href="https://www.x-mol.com/groups/liu_bifeng">Systems Biomedicine and Engineering Laboratory (Bi-Feng Liu Lab)</a>.</p>
-            </div>
-          </div>
-        </li>
-      </ol>
-    </section>
-
-    <section class="block" id="publications" aria-labelledby="publications-heading">
-      <h2 id="publications-heading">Publications</h2>
-      <div class="pub-bar">
-        <div class="filters" role="toolbar" aria-label="Filter publications">
-          <button type="button" data-filter="all" aria-pressed="true">All</button>
-          <button type="button" data-filter="lead" aria-pressed="false">Lead author</button>
-          <button type="button" data-filter="published" aria-pressed="false">Published</button>
-        </div>
-        <p class="count" id="pub-count">4 papers</p>
-      </div>
-
-      <div class="year-group">
-        <h3 class="year">2026</h3>
-        <ol class="pubs">
-          <li class="pub" id="pub-review" data-status="published" data-lead="false">
-            <a class="pub-title" href="https://doi.org/10.1002/ggn2.70046">Foundation Models for Microbiome Research: From Sequence Semantics to Community Dynamics and Multimodal World Models</a>
-            <p class="authors">Haohong Zhang, <strong class="me">Zixin Kang</strong>, Kang Ning</p>
-            <p class="meta">
-              <span class="venue"><cite>Advanced Genetics</cite> 7(3): e70046</span>
-              <span class="tag">Review</span>
-              <span class="actions"><a class="btn" href="https://doi.org/10.1002/ggn2.70046"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-paper"></use></svg>Paper</a></span>
-            </p>
-          </li>
-          <li class="pub" id="pub-mgm" data-status="published" data-lead="true">
-            <a class="pub-title" href="https://doi.org/10.1002/advs.202513333">MGM as a Large-Scale Pretrained Foundation Model for Microbiome Analyses in Diverse Contexts</a>
-            <p class="authors">Haohong Zhang<sup>*</sup>, Yuli Zhang<sup>*</sup>, <strong class="me">Zixin Kang</strong><sup>*</sup>, …, Kang Ning</p>
-            <p class="meta">
-              <span class="venue"><cite>Advanced Science</cite> 13(24): e13333</span>
-              <span class="actions"><a class="btn" href="https://doi.org/10.1002/advs.202513333"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-paper"></use></svg>Paper</a><a class="btn" href="https://github.com/HUST-NingKang-Lab/MGM"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-code"></use></svg>Code</a></span>
-            </p>
-          </li>
-        </ol>
-      </div>
-
-      <div class="year-group">
-        <h3 class="year">2025</h3>
-        <ol class="pubs">
-          <li class="pub" id="pub-atlantis" data-status="published" data-lead="true">
-            <a class="pub-title" href="https://doi.org/10.1093/bib/bbaf631.027">Discovery and optimization of antimicrobial peptides from extreme environments on global scale</a>
-            <p class="authors"><strong class="me">Zixin Kang</strong>, …, Kang Ning</p>
-            <p class="meta">
-              <span class="venue"><cite>Briefings in Bioinformatics</cite> 26(Suppl. 1): i21</span>
-              <span class="tag">Abstract</span>
-              <span class="actions"><a class="btn" href="https://doi.org/10.1093/bib/bbaf631.027"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-paper"></use></svg>Paper</a></span>
-            </p>
-          </li>
-        </ol>
-      </div>
-
-      <div class="year-group">
-        <h3 class="year">2024</h3>
-        <ol class="pubs">
-          <li class="pub" id="pub-bdb" data-status="published" data-lead="true">
-            <a class="pub-title" href="https://doi.org/10.1021/acs.analchem.4c02651">Drip-Dry Strategy Assisted Blu-Ray Disc Biosensor for Fast Point of Care Testing</a>
-            <p class="authors">Yunhao Zhang<sup>*</sup>, Wenjie Lv<sup>*</sup>, <strong class="me">Zixin Kang</strong><sup>*</sup>, …, Bi-Feng Liu</p>
-            <p class="meta">
-              <span class="venue"><cite>Analytical Chemistry</cite> 96(38): 15265–15276</span>
-              <span class="actions"><a class="btn" href="https://doi.org/10.1021/acs.analchem.4c02651"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-paper"></use></svg>Paper</a><a class="btn" href="https://github.com/kangzixin/BD_data_processing"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-code"></use></svg>Code</a></span>
-            </p>
-          </li>
-        </ol>
-      </div>
-
-      <p class="empty" id="pub-empty" hidden>No papers in this view.</p>
-    </section>
-
-    <footer class="foot">
-      <p><sup>*</sup> Equal contribution. Source: <a href="https://scholar.google.com/citations?user=aIDjz6MAAAAJ&hl=en">Google Scholar</a>.</p>
-      <p>Updated November 2026</p>
-      <p class="foot-credit"><img class="foot-mark" src="favicon.svg" width="16" height="16" alt="">© 2026 Zixin Kang</p>
-    </footer>
-  </main>
   </div>
-  <script src="js/site.js"></script>
+</main>
 </body>
 </html>
